@@ -1,0 +1,10 @@
+# Local run output
+out.txt
+*.log
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

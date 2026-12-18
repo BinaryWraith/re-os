@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE RSyntaxTheme SYSTEM "theme.dtd">
+<!--
+	Catppuccin Mocha for jadx-gui's code area (replaces the bundled "Druid" theme).
+	Palette: https://catppuccin.com/palette  (MIT)
+-->
+<RSyntaxTheme version="1.0">
+	<background color="1e1e2e" />
+	<caret color="f5e0dc" />
+	<selection useFG="false" bg="45475a" roundedEdges="false" />
+	<currentLineHighlight color="2a2b3d" fade="false" />
+	<marginLine fg="313244" />
+	<markAllHighlight color="514a6e" />
+	<markOccurrencesHighlight color="3e3c5a" border="false" />
+	<matchedBracket fg="f5e0dc" bg="585b70" highlightBoth="true" animate="false" />
+	<hyperlinks fg="89b4fa" />
+	<secondaryLanguages>
+		<language index="1" bg="252536" />
+		<language index="2" bg="232f2e" />
+		<language index="3" bg="2f2330" />
+	</secondaryLanguages>
+
+	<gutterBorder color="313244" />
+	<lineNumbers fg="6c7086" currentFG="b4befe" />
+	<foldIndicator fg="6c7086" armedFg="cdd6f4" iconBg="181825" iconArmedBg="313244" />
+	<iconRowHeader activeLineRange="cba6f7" />
+
+	<tokenStyles>
+		<!-- Semantic names, relabelled by the agent in jadx-theme/agent:
+		     methods = PREPROCESSOR, fields = REGEX, parameters = VARIABLE,
+		     locals = LITERAL_BACKQUOTE, classes = DATA_TYPE / FUNCTION,
+		     import/package paths = MARKUP_CDATA. -->
+		<style token="IDENTIFIER" fg="cdd6f4" />
+		<style token="RESERVED_WORD" fg="cba6f7" />
+		<style token="RESERVED_WORD_2" fg="cba6f7" />
+		<style token="ANNOTATION" fg="fab387" />
+		<style token="COMMENT_DOCUMENTATION" fg="7f849c" italic="true" />
+		<style token="COMMENT_EOL" fg="7f849c" italic="true" />
+		<style token="COMMENT_MULTILINE" fg="7f849c" italic="true" />
+		<style token="COMMENT_KEYWORD" fg="f5c2e7" italic="true" />
+		<style token="COMMENT_MARKUP" fg="94e2d5" italic="true" />
+		<style token="FUNCTION" fg="f9e2af" />
+		<style token="DATA_TYPE" fg="f9e2af" />
+		<style token="LITERAL_BOOLEAN" fg="fab387" />
+		<style token="LITERAL_NUMBER_DECIMAL_INT" fg="fab387" />
+		<style token="LITERAL_NUMBER_FLOAT" fg="fab387" />
+		<style token="LITERAL_NUMBER_HEXADECIMAL" fg="fab387" />
+		<style token="LITERAL_STRING_DOUBLE_QUOTE" fg="a6e3a1" />
+		<style token="LITERAL_CHAR" fg="a6e3a1" />
+		<style token="LITERAL_BACKQUOTE" fg="b4befe" />
+		<style token="MARKUP_TAG_DELIMITER" fg="9399b2" />
+		<style token="MARKUP_TAG_NAME" fg="89b4fa" />
+		<style token="MARKUP_TAG_ATTRIBUTE" fg="f9e2af" />
+		<style token="MARKUP_TAG_ATTRIBUTE_VALUE" fg="a6e3a1" />
+		<style token="MARKUP_COMMENT" fg="7f849c" italic="true" />
+		<style token="MARKUP_DTD" fg="cba6f7" />
+		<style token="MARKUP_PROCESSING_INSTRUCTION" fg="cba6f7" />
+		<style token="MARKUP_CDATA" fg="a6adc8" />
+		<style token="MARKUP_CDATA_DELIMITER" fg="f2cdcd" />
+		<style token="MARKUP_ENTITY_REFERENCE" fg="94e2d5" />
+		<style token="OPERATOR" fg="9399b2" />
+		<style token="PREPROCESSOR" fg="89b4fa" />
+		<style token="REGEX" fg="94e2d5" />
+		<style token="SEPARATOR" fg="9399b2" />
+		<style token="VARIABLE" fg="eba0ac" italic="true" />
+		<style token="WHITESPACE" fg="45475a" />
+
+		<style token="ERROR_IDENTIFIER" fg="f38ba8" />
+		<style token="ERROR_NUMBER_FORMAT" fg="f38ba8" />
+		<style token="ERROR_STRING_DOUBLE" fg="f38ba8" />
+		<style token="ERROR_CHAR" fg="f38ba8" />
+	</tokenStyles>
+</RSyntaxTheme>
