@@ -892,8 +892,8 @@ install_re_emu_helper() {
             RE_EMU_READY=yes
         else
             RE_EMU_READY=no
-            warn "The re-emu repository is private: log in first with 'gh auth login'"
-            warn "(git then uses that login), and re-run this script."
+            warn "Couldn't fetch the re-emu repository: check your network connection"
+            warn "and re-run this script."
         fi
     fi
     [[ "$RE_EMU_READY" == yes ]] || { FAILED+=("$helper"); return 0; }
